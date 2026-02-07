@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Valentine ❤️</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #ffe6f0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 18px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    position: absolute;
+}
+
+#yes {
+    background: #ff4d6d;
+    color: white;
+    position: relative;
+}
+
+#no {
+    background: #ccc;
+}
+</style>
+</head>
+
+<body>
+<div class="card">
+    <h2>Hey Aksh 💖</h2>
+    <h1>Will you be my Valentine? ❤️</h1>
+    <br><br>
+    <button id="yes" onclick="alert('Yayyy ❤️🥹')">Yes 💖</button>
+    <button id="no">No 💔</button>
+</div>
+
+<script>
+const noBtn = document.getElementById("no");
+
+noBtn.addEventListener("mouseenter", () => {
+    const x = Math.random() * (window.innerWidth - 100);
+    const y = Math.random() * (window.innerHeight - 100);
+    noBtn.style.left = x + "px";
+    noBtn.style.top = y + "px";
+});
+</script>
+</body>
+</html>
